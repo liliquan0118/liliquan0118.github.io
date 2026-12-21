@@ -432,6 +432,29 @@ img {
   color: var(--award);
 }
 
+/* The same list inside a homepage section: year headings step down a size. */
+.block .plain {
+  padding-bottom: 0;
+}
+
+.block .plain h2 {
+  margin-top: 26px;
+  color: var(--ink-2);
+  font-size: 1.15rem;
+}
+
+.block .plain h2:first-child {
+  margin-top: 0;
+}
+
+.block .plain hr {
+  margin: 8px 0 14px;
+}
+
+.block .plain p:last-child {
+  margin-bottom: 0;
+}
+
 /* ---------- Timeline rows (experience, education, awards) ---------- */
 
 .timeline__row {
