@@ -1,0 +1,15 @@
+<div class="cards">
+{%- for area in site.data.profile.interests %}
+  <article class="card">
+    <h3 class="card__title">{{ area.title }}</h3>
+    {%- if area.subtitle %}
+    <p class="card__sub">{{ area.subtitle }}</p>
+    {%- endif %}
+    <ul class="card__list">
+      {%- for topic in area.topics %}
+      <li>{{ topic }}</li>
+      {%- endfor %}
+    </ul>
+  </article>
+{%- endfor %}
+</div>

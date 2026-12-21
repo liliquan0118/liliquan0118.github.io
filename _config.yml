@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Lili Quan's Homepage"
 title_separator          : "-"
 name                     : &name "Lili Quan"
-description              : &description "Postdoc in Singapore Management University."
+description              : &description "Research Scientist at Singapore Management University."
 url                      : https://liliquan0118.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "liliquan0118/liliquan0118.github.io"
@@ -23,10 +23,10 @@ theme: null
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile3.jpg"
+  avatar           : "avatar.jpg"
   name             : "Lili Quan (权丽丽)"
   pronouns         : # example: "she/her"  
-  bio              : "Postdoc at Singapore Management University"
+  bio              : "Research Scientist at Singapore Management University"
   location         : "Singapore"
   employer         : "Singapore Management University"
   uri              : # URL

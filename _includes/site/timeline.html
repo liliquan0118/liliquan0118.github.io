@@ -1,0 +1,12 @@
+{%- comment -%} Dated rows. Usage: {% include site/timeline.html items=site.data.profile.education %} {%- endcomment -%}
+<ol class="timeline">
+{%- for item in include.items %}
+  <li class="timeline__row">
+    <div class="timeline__when">{{ item.when }}</div>
+    <div class="timeline__what">
+      <p class="timeline__title">{{ item.title }}{% if item.place %}<span class="timeline__place">{{ item.place }}</span>{% endif %}</p>
+      {%- if item.detail %}<p class="timeline__detail">{{ item.detail }}</p>{% endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ol>

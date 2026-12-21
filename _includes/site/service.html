@@ -1,0 +1,14 @@
+<dl class="service">
+{%- for group in site.data.profile.service %}
+  <div class="service__row">
+    <dt>{{ group.role }}</dt>
+    <dd>
+      <ul class="chips">
+        {%- for item in group.items %}
+        <li>{{ item }}</li>
+        {%- endfor %}
+      </ul>
+    </dd>
+  </div>
+{%- endfor %}
+</dl>

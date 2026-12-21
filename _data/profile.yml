@@ -1,0 +1,82 @@
+# Content for the homepage and the CV page. Edit the text here; the layout
+# lives in _layouts/site.html and _includes/site/.
+
+role: "Research Scientist"
+affiliation: "School of Computing and Information Systems, Singapore Management University"
+cv_pdf: "/assets/Curriculum_Vitae.pdf"
+
+# Newest first. `when` is free text.
+news:
+  - when: "2026"
+    text: 'Two papers accepted to <strong>ICSE 2027</strong>: <em>Beyond Safety</em>, on the exploitability of library vulnerabilities in LLM-based applications, and <em>TorchRepairBench</em>.'
+  - when: "Sep 2026"
+    text: 'Our paper <em>Are We Stuck?</em> received an <strong>ACM SIGSOFT Distinguished Paper Award</strong> at ISSTA 2026.'
+  - when: "2026"
+    text: '<em>Refine2Diff</em> accepted to <strong>ASE 2026</strong>.'
+  - when: "Jan 2026"
+    text: 'Joined Singapore Management University as a Research Scientist.'
+  - when: "Nov 2025"
+    text: 'Received my Ph.D. from Tianjin University.'
+
+# Research interests: two cards. `topics` may contain inline HTML.
+interests:
+  - title: "AI4SE"
+    subtitle: "AI for Software Engineering"
+    topics:
+      - "<strong>Protocol software security and testing</strong>: fuzzing protocol implementations; checking consistency between protocol specifications and code"
+  - title: "SE4AI"
+    subtitle: "Software Engineering for AI"
+    topics:
+      - "<strong>LLM supply chain security</strong>: software composition analysis for LLM applications; vulnerability discovery and exploitation across the supply chain; security of agentic software"
+      - "<strong>Deep learning testing</strong>: testing deep learning frameworks and deep learning models"
+
+experience:
+  - when: "Jan 2026 – Present"
+    title: "Research Scientist"
+    place: "Singapore Management University"
+    detail: 'School of Computing and Information Systems · with <a href="https://xiaofeixie.bitbucket.io/">Prof. Xiaofei Xie</a>'
+
+education:
+  - when: "2021 – 2025"
+    title: "Ph.D. in Computer Science and Technology"
+    place: "Tianjin University"
+    detail: 'College of Intelligence and Computing · advised by <a href="https://cic.tju.edu.cn/faculty/lxh/index.html">Prof. Xiaohong Li</a>'
+  - when: "2023 – 2024"
+    title: "Visiting Ph.D. Student (CSC joint training program)"
+    place: "Singapore Management University"
+    detail: 'School of Computing and Information Systems · advised by <a href="https://xiaofeixie.bitbucket.io/">Prof. Xiaofei Xie</a>'
+  - when: "2018 – 2021"
+    title: "M.S. in Computer Science and Technology"
+    place: "Tianjin University"
+    detail: "College of Intelligence and Computing · successive master's–doctoral program"
+  - when: "2014 – 2018"
+    title: "B.S. in Computer Science and Technology"
+    place: "Tianjin University of Finance and Economics"
+
+awards:
+  - when: "2026"
+    title: "ACM SIGSOFT Distinguished Paper Award"
+    detail: "ISSTA 2026"
+  - when: "2023"
+    title: "China Scholarship Council (CSC) Scholarship"
+    detail: "State-sponsored joint Ph.D. training program"
+  - when: "2019"
+    title: "Second Prize, Tianjin Information Security Attack–Defense Competition"
+
+service:
+  - role: "Program Committee"
+    items:
+      - "MSR 2027"
+      - "MSR 2026 (Junior PC)"
+      - "FSE 2026 — Ideas, Visions and Reflections Track"
+      - "WWW 2026/2027"
+      - "LLMSC 2025"
+  - role: "Artifact Evaluation Committee"
+    items:
+      - "ASE 2026"
+      - "ISSTA 2026"
+  - role: "Journal Reviewer"
+    items:
+      - "IEEE Transactions on Software Engineering (TSE)"
+      - "ACM Transactions on Software Engineering and Methodology (TOSEM)"
+      - "Journal of Software: Evolution and Process"
