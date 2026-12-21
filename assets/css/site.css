@@ -312,36 +312,6 @@ img {
   min-width: 0;
 }
 
-/* ---------- News ---------- */
-
-.news__row {
-  display: grid;
-  grid-template-columns: 84px minmax(0, 1fr);
-  gap: 16px;
-  padding: 9px 0;
-}
-
-.news__row:first-child {
-  padding-top: 2px;
-}
-
-.news__when,
-.timeline__when {
-  color: var(--ink-3);
-  font-size: 0.86rem;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.9;
-  white-space: nowrap;
-}
-
-.news__text {
-  color: var(--ink-2);
-}
-
-.news__text strong {
-  color: var(--ink);
-}
-
 /* ---------- Research interest cards ---------- */
 
 .cards {
@@ -472,6 +442,14 @@ img {
   padding-bottom: 0;
 }
 
+.timeline__when {
+  color: var(--ink-3);
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.9;
+  white-space: nowrap;
+}
+
 .timeline__title {
   font-weight: 600;
   line-height: 1.45;
@@ -588,7 +566,6 @@ img {
     grid-column: 1;
   }
 
-  .news__row,
   .timeline__row,
   .service__row {
     grid-template-columns: 1fr;
